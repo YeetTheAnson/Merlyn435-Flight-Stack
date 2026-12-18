@@ -57,7 +57,7 @@
 	)
 	(attr smd)
 	(fp_text user "RX"
-		(at -1.8 0.45 0)
+		(at -1.85 0.45 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "4d07bf53-4071-4e60-988c-173f18185bd0")

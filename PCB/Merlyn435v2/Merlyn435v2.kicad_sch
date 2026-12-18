@@ -15977,6 +15977,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 236.22 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "03d120b1-2a49-4e4a-9d56-b5e760991404")
 		)
@@ -16189,6 +16198,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 76.2 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 76.2 36.83 0)
 			(effects
 				(font
@@ -16527,6 +16545,15 @@
 			)
 		)
 		(property "LCSC Part" "C25744"
+			(at 176.53 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 176.53 64.77 0)
 			(effects
 				(font
@@ -16939,6 +16966,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 76.2 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "25a5af78-fa91-450e-90b5-22e835df1912")
 		)
@@ -17204,6 +17240,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 317.5 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "11a42a8a-a9ef-4fb4-af46-700eb994206f")
 		)
@@ -17283,6 +17328,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 308.61 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b9969535-cb3d-4e5c-8417-bc580b72df67")
 		)
@@ -17345,6 +17399,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 140.97 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 140.97 252.73 0)
 			(effects
 				(font
@@ -17494,6 +17557,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 111.76 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "150d84c8-4cba-4bc6-8447-ead94011efd6")
 		)
@@ -17565,6 +17637,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 24.13 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 24.13 67.31 0)
 			(effects
 				(font
@@ -17645,6 +17726,15 @@
 		)
 		(property "LCSC Part" "C25905"
 			(at 311.15 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 311.15 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17852,6 +17942,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 187.96 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3ae6f1a8-12c8-42e9-837c-ab30cc96bf73")
 		)
@@ -17920,6 +18019,15 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 219.71 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 219.71 142.24 0)
 			(effects
 				(font
@@ -18137,6 +18245,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 33.02 242.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5ef92197-5ce3-4202-a420-bcedc15082c7")
 		)
@@ -18215,6 +18332,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 132.08 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8d5c9f07-0b46-456e-9aa6-187e3758bb5e")
 		)
@@ -18285,6 +18411,15 @@
 			)
 		)
 		(property "LCSC Part" "C25772"
+			(at 132.08 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 132.08 59.69 0)
 			(effects
 				(font
@@ -18372,6 +18507,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 223.52 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c3801299-9e22-4ce7-88c2-62aee5246699")
 		)
@@ -18443,6 +18587,15 @@
 			)
 		)
 		(property "LCSC Part" "C25744"
+			(at 222.25 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 222.25 163.83 0)
 			(effects
 				(font
@@ -18725,6 +18878,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 217.17 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3f3972a0-c0b4-4500-a864-6ab41119407d")
 		)
@@ -18998,6 +19160,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 233.68 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "598c6165-576e-46d8-a925-0732b77f3aa3")
 		)
@@ -19207,6 +19378,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 175.26 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "36fecf4b-4543-4bc7-a953-249063c1c8b4")
 		)
@@ -19228,7 +19408,7 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "4a5e26e1-e62d-4264-a7d1-3fd926aa660a")
@@ -19279,6 +19459,15 @@
 		)
 		(property "LCSC Part" "C25867"
 			(at 299.72 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 299.72 54.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19357,6 +19546,15 @@
 			)
 		)
 		(property "LCSC Part" "C25744"
+			(at 304.8 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 304.8 58.42 0)
 			(effects
 				(font
@@ -19450,7 +19648,7 @@
 		(at 99.06 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "4d9b3162-d436-4195-ba31-aa7c05bd87fe")
@@ -19517,6 +19715,15 @@
 		)
 		(property "LCSC Part" "C5383002"
 			(at 99.06 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 99.06 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19809,6 +20016,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 189.23 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "2e368cf7-6c8f-4041-b5f8-5cf5bb6de4c1")
 		)
@@ -19897,6 +20113,15 @@
 		)
 		(property "LCSC Part" "C5178937"
 			(at 247.65 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 247.65 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20065,7 +20290,7 @@
 		(at 39.37 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "5301378c-d844-4e23-be46-028801e6edaf")
@@ -20132,6 +20357,15 @@
 		)
 		(property "LCSC Part" "C7519"
 			(at 39.37 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 39.37 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20359,6 +20593,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 175.26 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "31b5db42-56ac-4c13-bc50-7b16103b9359")
 		)
@@ -20444,6 +20687,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 88.9 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5f61fa7e-b34f-4bd8-9aa4-8e9deb0d7623")
 		)
@@ -20514,6 +20766,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 119.38 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 119.38 36.83 0)
 			(effects
 				(font
@@ -20990,6 +21251,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 185.42 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7d805575-15c0-424d-b1ba-eb2ef75a4661")
 		)
@@ -21060,6 +21330,15 @@
 			)
 		)
 		(property "LCSC Part" "C15195"
+			(at 229.87 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 229.87 228.6 0)
 			(effects
 				(font
@@ -21212,6 +21491,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 147.32 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "0ec98cd6-49ce-4622-acdd-d028650cd58d")
 		)
@@ -21355,6 +21643,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 143.51 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "db6ac942-9029-4717-aac0-16d2993c2f1f")
 		)
@@ -21440,7 +21737,7 @@
 		(at 119.38 194.31 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "651d5494-40ca-4b99-a2fa-3acc5378e187")
@@ -21482,6 +21779,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C2845367"
+			(at 119.38 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 119.38 194.31 0)
 			(effects
 				(font
@@ -21651,6 +21966,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 132.08 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "87e1a90e-7b68-4454-9931-29305970c996")
 		)
@@ -21792,6 +22116,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 125.73 34.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4a9d7c00-37b2-4f6a-8464-98b1417ddd26")
 		)
@@ -21879,6 +22212,15 @@
 		)
 		(property "LCSC Part" "C53025794"
 			(at 50.8 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 50.8 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22057,6 +22399,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 154.94 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "77fad070-5168-40e0-ac80-2a510ecd4339")
 		)
@@ -22195,6 +22546,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 143.51 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "f65e84b8-7c68-4d60-8d47-0931a6d5dd1b")
 		)
@@ -22227,7 +22587,7 @@
 		(at 83.82 36.83 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "6c4272a3-55f8-4970-a000-e7f0f6835e0e")
@@ -22277,6 +22637,15 @@
 			)
 		)
 		(property "LCSC Part" "C29823 "
+			(at 83.82 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 83.82 36.83 0)
 			(effects
 				(font
@@ -22347,6 +22716,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 152.4 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 152.4 252.73 0)
 			(effects
 				(font
@@ -22493,6 +22871,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 125.73 57.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8b4c6ab7-7fe5-4672-a40f-013aaedcd902")
 		)
@@ -22563,6 +22950,15 @@
 			)
 		)
 		(property "LCSC Part" "C15850"
+			(at 143.51 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 143.51 59.69 0)
 			(effects
 				(font
@@ -22715,6 +23111,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 266.7 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7bb0811c-bb45-49db-b3a5-4afb7f142c56")
 		)
@@ -22851,6 +23256,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 82.55 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 82.55 184.15 0)
 			(effects
 				(font
@@ -23009,7 +23423,7 @@
 		(at 107.95 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "74ce29dc-434a-4732-a049-f81648d26973")
@@ -23074,8 +23488,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C648950"
+		(property "LCSC Part" "C648952"
 			(at 107.95 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 107.95 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23233,6 +23656,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 176.53 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e53473bb-e4f1-4b7a-8334-28b34a8c98f0")
 		)
@@ -23376,6 +23808,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 231.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "de8c00fc-a9ca-4b9e-be91-f58b9a86510f")
 		)
@@ -23463,6 +23904,15 @@
 		)
 		(property "LCSC Part" "C967019"
 			(at 267.97 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 267.97 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23650,6 +24100,15 @@
 		)
 		(property "LCSC Part" "C2940195"
 			(at 46.99 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 46.99 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23887,6 +24346,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 31.75 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "66bc2260-a754-4a87-b51a-0737c63e4491")
 		)
@@ -23957,6 +24425,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 189.23 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 189.23 90.17 0)
 			(effects
 				(font
@@ -24109,6 +24586,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 176.53 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "db752478-d7c5-40d5-a40f-bdcb02986b0d")
 		)
@@ -24179,6 +24665,15 @@
 			)
 		)
 		(property "LCSC Part" "C15195"
+			(at 231.14 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 231.14 191.77 0)
 			(effects
 				(font
@@ -24330,6 +24825,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 198.12 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "2ea0fd11-25f3-4dae-8729-4ae4c8f53332")
 		)
@@ -24465,6 +24969,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 172.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "8056f780-ce13-49a3-8c2e-f7a6cb159d49")
 		)
@@ -24550,6 +25063,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 222.25 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6457214c-99f7-45c7-939d-fe1f8b572095")
 		)
@@ -24570,7 +25092,7 @@
 		(at 323.85 140.97 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "8a659011-1618-4ab2-8265-8e7d45054752")
@@ -24639,6 +25161,15 @@
 		)
 		(property "LCSC Part" "C19272774"
 			(at 303.53 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 323.85 140.97 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24722,6 +25253,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 207.01 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 207.01 90.17 0)
 			(effects
 				(font
@@ -24938,6 +25478,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 80.01 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "67f1a0f0-ae64-4022-9d1d-00d062dc51aa")
 		)
@@ -25000,6 +25549,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 181.61 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 181.61 194.31 0)
 			(effects
 				(font
@@ -25157,6 +25715,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 29.21 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "351ae044-a13d-4ca6-a6c5-3428a1909305")
 		)
@@ -25242,7 +25809,7 @@
 		(at 40.64 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "94ab2a98-b978-4c2e-aa64-776bb5fe3b40")
@@ -25291,6 +25858,15 @@
 		)
 		(property "LCSC Part" "C5187472"
 			(at 40.64 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 40.64 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25543,6 +26119,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 69.85 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1f12b15c-c33c-4f93-b730-d482ab3d9a27")
 		)
@@ -25613,6 +26198,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 259.08 259.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 259.08 259.08 0)
 			(effects
 				(font
@@ -25836,7 +26430,7 @@
 		(at 212.09 207.01 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "9cf461fd-bac2-4af9-8c1a-92850527224c")
@@ -25905,6 +26499,15 @@
 		)
 		(property "LCSC Part" "C3034316"
 			(at 191.77 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 212.09 207.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26126,6 +26729,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 76.2 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "487afcbb-aff8-4f17-8741-fd8d9aa15917")
 		)
@@ -26328,6 +26940,15 @@
 		)
 		(property "LCSC Part" "C25905"
 			(at 25.4 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 25.4 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26674,6 +27295,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 135.89 156.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "8a4ea72d-c8f7-4ef0-876b-a5a7c64a2a13")
 		)
@@ -26948,6 +27578,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 142.24 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "944afb91-a901-4de1-a900-264a65bc112a")
 		)
@@ -27019,6 +27658,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 237.49 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 237.49 130.81 0)
 			(effects
 				(font
@@ -27114,6 +27762,15 @@
 		)
 		(property "LCSC Part" "C2151551"
 			(at 255.27 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 255.27 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27399,6 +28056,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 33.02 248.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "54434168-80ea-4e8a-9a00-dc96018c19cc")
 		)
@@ -27419,7 +28085,7 @@
 		(at 308.61 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "b2ad7408-a4ac-425e-890a-a3dd630484e9")
@@ -27597,6 +28263,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 308.61 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "dbe040b8-0e5e-4521-aeb7-cf0a613c96ac")
 		)
@@ -27674,6 +28349,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 308.61 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 308.61 125.73 0)
 			(effects
 				(font
@@ -27832,7 +28516,7 @@
 		(at 326.39 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "b4abfe65-4af3-4f0f-8071-2ecf93a64941")
@@ -27871,6 +28555,15 @@
 			)
 		)
 		(property "Description" "small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 326.39 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 326.39 203.2 0)
 			(effects
 				(font
@@ -27957,6 +28650,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 195.58 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "15dccd15-caf3-4bef-9d39-da8fee014914")
 		)
@@ -28027,6 +28729,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 104.14 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 104.14 228.6 0)
 			(effects
 				(font
@@ -28179,6 +28890,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 25.4 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "47996d13-3b76-479c-aaf5-74f966152fa8")
 		)
@@ -28199,7 +28919,7 @@
 		(at 181.61 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "b8897d06-b3d8-462d-8a14-54610ccc4ab6")
@@ -28268,6 +28988,15 @@
 		)
 		(property "LCSC Part" "C400090"
 			(at 201.93 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 181.61 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28612,6 +29341,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 105.41 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d4e415df-adfe-494c-a9e1-ac9f78b442ea")
 		)
@@ -28777,6 +29515,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 278.13 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ef4814e9-589d-4f84-9d62-ff560e38cb07")
 		)
@@ -28857,6 +29604,15 @@
 			)
 		)
 		(property "LCSC Part" "C96446"
+			(at 147.32 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 147.32 36.83 0)
 			(effects
 				(font
@@ -28992,6 +29748,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 163.83 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 163.83 252.73 0)
 			(effects
 				(font
@@ -29141,6 +29906,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 149.86 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b555d628-2dfb-4dd1-8824-814fc99c3686")
 		)
@@ -29161,7 +29935,7 @@
 		(at 130.81 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "c316fd00-3b0d-4cc7-a170-b93d4767b846")
@@ -29228,6 +30002,15 @@
 		)
 		(property "LCSC Part" "C9055"
 			(at 130.81 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 130.81 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29524,7 +30307,7 @@
 		(at 309.88 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "c86338f8-1382-411d-b116-a6120b88a7f4")
@@ -29568,6 +30351,15 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 309.88 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 309.88 54.61 0)
 			(effects
 				(font
@@ -29657,6 +30449,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 132.08 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0b7de185-e803-4a25-8838-35a315858388")
 		)
@@ -29735,6 +30536,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 115.57 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "95ffd002-6478-4c9c-87dc-2fc1bfbc7aa0")
 		)
@@ -29798,6 +30608,15 @@
 		)
 		(property "Description" ""
 			(at 196.85 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 194.31 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29955,6 +30774,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 283.21 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ed967a11-ba22-4d8c-9680-c8aa36618118")
 		)
@@ -30026,6 +30854,15 @@
 			)
 		)
 		(property "LCSC Part" "C15525"
+			(at 74.93 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 74.93 184.15 0)
 			(effects
 				(font
@@ -30112,6 +30949,15 @@
 			)
 		)
 		(property "LCSC Part" "C965793"
+			(at 302.26 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 302.26 80.01 0)
 			(effects
 				(font
@@ -30264,6 +31110,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 292.1 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "61d48988-8263-4ddb-912d-1fab96199b41")
 		)
@@ -30399,6 +31254,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 214.63 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 214.63 226.06 0)
 			(effects
 				(font
@@ -30812,6 +31676,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 233.68 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e5f3a3d5-5d93-4de1-9615-5684d1a0028e")
 		)
@@ -30883,6 +31756,15 @@
 			)
 		)
 		(property "LCSC Part" "C32949"
+			(at 302.26 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 302.26 135.89 0)
 			(effects
 				(font
@@ -31034,6 +31916,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 113.03 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "db264351-8637-4f55-9427-b94e424e2f09")
 		)
@@ -31112,6 +32003,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 212.09 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "664098e1-67df-4b2e-bb66-bfcd1dbb7d4b")
 		)
@@ -31132,7 +32032,7 @@
 		(at 99.06 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "de6a2708-22c4-41cd-be95-ff953fe43f3d")
@@ -31199,6 +32099,15 @@
 		)
 		(property "LCSC Part" "C5383002"
 			(at 99.06 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 99.06 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31288,6 +32197,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 175.26 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c6a61d11-182e-419e-b4dc-de160ea537ea")
 		)
@@ -31355,6 +32273,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 25.4 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 25.4 219.71 0)
 			(effects
 				(font
@@ -31580,6 +32507,15 @@
 		)
 		(property "LCSC Part" "C42388749"
 			(at 148.59 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 148.59 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31836,6 +32772,15 @@
 			)
 		)
 		(property "LCSC Part" "C32949"
+			(at 200.66 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 200.66 41.91 0)
 			(effects
 				(font
@@ -32189,7 +33134,7 @@
 		(at 83.82 59.69 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "edfb6657-3c79-46a5-87ef-56955190aa5a")
@@ -32239,6 +33184,15 @@
 			)
 		)
 		(property "LCSC Part" "C29823 "
+			(at 83.82 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 83.82 59.69 0)
 			(effects
 				(font
@@ -32391,6 +33345,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 111.76 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b3367697-0dde-47a4-b9ce-05aa245a2630")
 		)
@@ -32534,6 +33497,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 144.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1f5b32c6-7fd9-41ab-92c5-3465fdef2c72")
 		)
@@ -32661,6 +33633,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 129.54 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 129.54 252.73 0)
 			(effects
 				(font
@@ -32939,6 +33920,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 119.38 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "f40d32f8-9f3e-407c-a2cf-2b51e1fb9011")
 		)
@@ -33148,6 +34138,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 193.04 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b819bebf-a7bd-411d-8aa7-7cd672d5a394")
 		)
@@ -33235,6 +34234,15 @@
 		)
 		(property "LCSC Part" "C54582187"
 			(at 50.8 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 50.8 222.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33466,6 +34474,15 @@
 			)
 		)
 		(property "LCSC Part" "C307331"
+			(at 180.34 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 180.34 90.17 0)
 			(effects
 				(font

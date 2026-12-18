@@ -17,32 +17,98 @@ The MerlynESC is a 4 in 1 ESC which runs on Bluejay firmware and also operates f
 ![image](assets/ESCSpecs.png)
 ![image](assets/Comparison.png)
 
-| Feature | Merlyn435 | Merlyn411 |
-|---|---|---|
-| **MCU** | AT32F435CGU7 @ 288MHz | STM32F411CEU6 @ 100MHz |
-| **MCU Flash Size** | 1024kB | 512kB |
-| **UART Interfaces** | 5 Hardware UART (2 internal, 3 free) | 2 Hardware UART + 1 SoftSerial (1 internal, 1 softserial, 1 free) |
-| **IMU** | LSM6DSK320X (SPI) | MPU6500 (SPI) |
-| **Barometer** | BMP388 (I2C) | None |
-| **OSD** | AT7456E (SPI) | AT7456E (SPI) |
-| **Blackbox Flash** | 16MB (SPI) | 16MB (SPI) |
-| **Integrated Receiver** | Serial ExpressLRS 2.4GHz  | Serial ExpressLRS 2.4GHz |
-| **Mounting Size** | M2 20x20mm | M2 25.5x25.5mm |
-| **BEC** | 5V 2A @ 1.1MHz Synchronous | 5V 2A @ 150kHz Asynchronous |
-| **ESC Connection** | 8 pin JST-SH (Betaflight standard) | Direct solder pads |
-
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Merlyn435 V2</th>
+      <th>Merlyn435</th>
+      <th>Merlyn411</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>MCU</strong></td>
+      <td colspan="2">AT32F435CGU7 @ 288MHz</td>
+      <td>STM32F411CEU6 @ 100MHz</td>
+    </tr>
+    <tr>
+      <td><strong>MCU Flash Size</strong></td>
+      <td colspan="2">1024kB</td>
+      <td>512kB</td>
+    </tr>
+    <tr>
+      <td><strong>UART Interfaces</strong></td>
+      <td colspan="2">5 Hardware UART (2 internal, 3 free)</td>
+      <td>2 Hardware UART + 1 SoftSerial (1 internal, 1 softserial, 1 free)</td>
+    </tr>
+    <tr>
+      <td><strong>IMU</strong></td>
+      <td colspan="2">LSM6DSK320X (SPI)</td>
+      <td>MPU6500 (SPI)</td>
+    </tr>
+    <tr>
+      <td><strong>Barometer</strong></td>
+      <td colspan="2">BMP388 (I2C)</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>OSD</strong></td>
+      <td>AT7456ELAH (SPI)</td>
+      <td colspan="2">AT7456E (SPI)</td>
+    </tr>
+    <tr>
+      <td><strong>Blackbox Flash</strong></td>
+      <td>8MB (SPI)</td>
+      <td colspan="2">16MB (SPI)</td>
+    </tr>
+    <tr>
+      <td><strong>Integrated Receiver</strong></td>
+      <td colspan="2">Serial ExpressLRS 2.4GHz</td>
+      <td>Serial ExpressLRS 2.4GHz</td>
+    </tr>
+    <tr>
+      <td><strong>Mounting Size</strong></td>
+      <td colspan="2">M2 20x20mm</td>
+      <td>M2 25.5x25.5mm</td>
+    </tr>
+    <tr>
+      <td><strong>BEC</strong></td>
+      <td>5V + 9V 2A @ 1.1MHz Synchronous</td>
+      <td>5V 2A @ 1.1MHz Synchronous</td>
+      <td>5V 2A @ 150kHz Asynchronous</td>
+    </tr>
+    <tr>
+      <td><strong>ESC Connection</strong></td>
+      <td colspan="2">8 pin JST-SH (Betaflight standard)</td>
+      <td>Direct solder pads</td>
+    </tr>
+    <tr>
+      <td><strong>SBUS Inversion</strong></td>
+      <td>Yes</td>
+      <td>No</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><strong>FPV System</strong></td>
+      <td>Digital + Analog</td>
+      <td>Analog only</td>
+      <td>Analog only</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Hardware Specifications
 
-### Merlyn435
+### Merlyn435 V2
 * **MCU:** AT32F435CGU7
 * **IMU:** LSM6DSK320X @ SPI1
 * **Barometer:** BMP388 @ 0x76
-* **OSD:** AT7456E @ SPI2
-* **Blackbox:** W25Q128JV 16MB Flash @ SPI2
+* **OSD:** AT7456ELAH @ SPI2
+* **Blackbox:** W25Q64JV 8MB Flash @ SPI2
 * **Receiver:** Serial ExpressLRS (ESP8285 + SX1281) @ UART2
 * **Voltage range:** 2-6s LiPo / Li-ion / LiHV
-* **Power Supply:** LMR51420YDDCR buck converter + SPX3819M5-L-3-3 LDO
+* **Power Supply:** 2x LMR51420YDDCR buck converter + SPX3819M5-L-3-3 LDO
 * **Mounting:** M2 20x20mm
 
 ### MerlynESC
